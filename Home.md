@@ -1,2 +1,3 @@
 # Welcome to SAP SD Invoice ArchiveLink Check wiki!
 
+With the advent of Electronic Invoices the government's start to request that the company's store the Print Invoice Documents for a determined period of time. So, some companies begun to use SAP [ArchiveLink](https://help.sap.com/saphelp_nw70/helpdata/en/5e/566039b85f9443e10000000a114084/frameset.htm) Standard solution in order to store the invoices. 
