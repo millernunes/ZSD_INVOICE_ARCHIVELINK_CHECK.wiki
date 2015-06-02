@@ -8,4 +8,5 @@ The Idea of this project is create a new tool that enables the companies identif
 
 Please see the [Project Page](http://millernunes.github.io/ZSD_INVOICE_ARCHIVELINK_CHECK) for more details.
 
+![Selection Screen](https://github.com/millernunes/ZSD_INVOICE_ARCHIVELINK_CHECK/blob/gh-pages/images/IMAGE_01.jpg)
 ![Main Screen](https://github.com/millernunes/ZSD_INVOICE_ARCHIVELINK_CHECK/blob/gh-pages/images/IMAGE_02.jpg)
