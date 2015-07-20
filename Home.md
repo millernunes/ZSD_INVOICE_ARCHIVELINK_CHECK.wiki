@@ -6,7 +6,7 @@ But, with the passing of years, some companies realize that some documents were 
 
 The Idea of this project is create a new tool that enables the companies identify which documents are archived, and how many times they are stored. 
 
-Please see the [Project Page](http://millernunes.github.io/ZSD_INVOICE_ARCHIVELINK_CHECK) for more details.
+Below you can see the screenshots of the program:
 
 ![Selection Screen](https://github.com/millernunes/ZSD_INVOICE_ARCHIVELINK_CHECK/blob/gh-pages/images/IMAGE_01.jpg)
 ![Main Screen](https://github.com/millernunes/ZSD_INVOICE_ARCHIVELINK_CHECK/blob/gh-pages/images/IMAGE_02.jpg)
