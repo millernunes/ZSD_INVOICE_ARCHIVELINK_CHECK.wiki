@@ -10,3 +10,13 @@ Below you can see the screenshots of the program:
 
 ![Selection Screen](https://github.com/millernunes/ZSD_INVOICE_ARCHIVELINK_CHECK/blob/gh-pages/images/IMAGE_01.jpg)
 ![Main Screen](https://github.com/millernunes/ZSD_INVOICE_ARCHIVELINK_CHECK/blob/gh-pages/images/IMAGE_02.jpg)
+
+
+
+###How to Install ArchiveLink Check in your ECC
+
+In order to install ArchiveLink Check program, you should have already installed SAPLink plugin in your ECC.
+SAPlink is a project that aims to make it easier to share ABAP developments between programmers. It provides the ability to easily distribute and package custom objects. Please visit the [SAPLink Project](https://www.assembla.com/spaces/saplink/wiki) page for further information. 
+You can also consult the [SAPLink User Documention](http://wiki.scn.sap.com/wiki/display/ABAP/SAPlink+User+Documentation) to now more about this tool.
+
+![SAPLink logo](http://farm1.static.flickr.com/150/354949868_5242f22ca6_m.jpg)
