@@ -12,6 +12,8 @@ Below you can see the screenshots of the program:
 ![Main Screen](https://github.com/millernunes/ZSD_INVOICE_ARCHIVELINK_CHECK/blob/gh-pages/images/IMAGE_02.jpg)
 
 
+***
+
 
 ###How to Install ArchiveLink Check in your ECC
 
